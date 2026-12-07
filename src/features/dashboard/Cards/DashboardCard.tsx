@@ -16,7 +16,6 @@ import {
     newCopiedFlashMessage,
     openUrl,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { clipboard } from 'electron';
 
 import { documentation } from '../../../../resources/docs/dashboardFields';
 import {
@@ -137,9 +136,9 @@ const CardEntry = ({ fieldKey, value, title, style }: CardEntry) => {
         }
     };
 
-    const copyFieldValue = () => {
+    const copyFieldValue = async () => {
         if (isCopiable(value)) {
-            clipboard.writeText(value.toString());
+            await navigator.clipboard.writeText(value.toString());
             dispatch(newCopiedFlashMessage());
             showCopiable(false);
             setShowTooltip(false);

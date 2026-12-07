@@ -3,6 +3,8 @@
 ### Changed
 
 - Updated dependencies.
+- Made the application compatible with the upcoming major release of nRF Connect
+  for Desktop.
 
 ## 2.8.0 - 2026-07-15
 
