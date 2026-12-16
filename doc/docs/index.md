@@ -32,6 +32,7 @@ For installation instructions, see [Installing nRF Connect for Desktop apps](htt
 The Cellular Monitor app supports the following Development Kits (DKs) and prototyping platforms for cellular development:
 
 - nRF91 Series DK
+- nRF9251 DK
 - Nordic Thingy:91™
 - Nordic Thingy:91 X™
 - Custom boards with an nRF91 Series System in Package (SiP)
