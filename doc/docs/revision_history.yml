@@ -2,6 +2,9 @@ tool:
 - name: Cellular Monitor app
   link: true
 sections:
+- name: December 2026
+  entries:
+  - "Added the nRF9251 DK to the list of [supported devices](index.md#minimum-requirements-and-limitations)."
 - name: July 2026
   entries:
   - "Moved the [Preparing the device for modem trace](capturing.md#preparing-the-device-for-modem-trace) page to the [Capturing modem trace data](capturing.md) page."
