@@ -13,8 +13,8 @@ import Icon from '@mdi/react';
 import {
     Card,
     colors,
-    newCopiedFlashMessage,
     openUrl,
+    showToast,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
 
 import { documentation } from '../../../../resources/docs/dashboardFields';
@@ -139,7 +139,12 @@ const CardEntry = ({ fieldKey, value, title, style }: CardEntry) => {
     const copyFieldValue = async () => {
         if (isCopiable(value)) {
             await navigator.clipboard.writeText(value.toString());
-            dispatch(newCopiedFlashMessage());
+            dispatch(
+                showToast({
+                    message: 'Copied to clipboard',
+                    variant: 'success',
+                }),
+            );
             showCopiable(false);
             setShowTooltip(false);
         }

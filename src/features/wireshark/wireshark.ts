@@ -8,9 +8,9 @@ import {
     type AppThunk,
     logger,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { exec, execSync } from 'child_process';
-import { accessSync, constants } from 'fs';
-import { join, sep } from 'path';
+import { exec, execSync } from 'node:child_process';
+import { accessSync, constants } from 'node:fs';
+import { join, sep } from 'node:path';
 
 import { type RootState } from '../../app/appReducer';
 import { getWiresharkPath } from '../../app/store';

@@ -8,7 +8,7 @@ import {
     logger,
     type SerialPort,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import EventEmitter from 'events';
+import EventEmitter from 'node:events';
 import { type Terminal } from 'xterm-headless';
 
 export interface ICallbacks {

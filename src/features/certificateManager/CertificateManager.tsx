@@ -17,8 +17,8 @@ import {
     logger,
     type SerialPort,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { readFileSync } from 'fs';
-import { homedir } from 'os';
+import { readFileSync } from 'node:fs';
+import { homedir } from 'node:os';
 
 import { type ShellParser } from '../shell/shellParser';
 import {

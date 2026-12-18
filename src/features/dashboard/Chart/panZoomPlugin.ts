@@ -28,7 +28,6 @@ import {
 declare global {
     interface Array<T> {
         reverseMap<R>(callback?: (item: T) => R): R[];
-        findLast(callback: (item: T) => boolean): T | undefined;
     }
 }
 
@@ -50,13 +49,13 @@ if (!Array.prototype.reverseMap) {
     // eslint-disable-next-line no-extend-native
     Array.prototype.findLast = function findLast<T>(
         this: T[],
-        callback: (item: T) => boolean,
+        callback: (item: T, index: number, array: T[]) => boolean,
     ) {
         for (let i = this.length - 1; i >= 0; i -= 1) {
-            if (callback(this[i])) return this[i];
+            if (callback(this[i], i, this)) return this[i];
         }
         return undefined;
-    };
+    } as typeof Array.prototype.findLast;
 }
 const initRange = (chart: Chart) => {
     const { options, data } = getState(chart);

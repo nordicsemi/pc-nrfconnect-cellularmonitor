@@ -7,7 +7,7 @@
 import { dialog, getCurrentWindow, shell } from '@electron/remote';
 import { getAppDataDir } from '@nordicsemiconductor/pc-nrfconnect-shared';
 import { type FileFilter } from 'electron';
-import path from 'path';
+import path from 'node:path';
 
 import { autoDetectDbRootFolder } from '../app/store';
 

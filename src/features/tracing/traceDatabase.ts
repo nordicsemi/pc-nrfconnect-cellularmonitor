@@ -9,9 +9,9 @@ import {
     getAppDataDir,
     logger,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { copyFileSync, existsSync, mkdirSync, readdirSync } from 'fs';
-import { readFile, writeFile } from 'fs/promises';
-import { join } from 'path';
+import { copyFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
+import { readFile, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
 
 import { autoDetectDbRootFolder, storeManualDbFilePath } from '../../app/store';
 import { type SupportedDeviceVersion } from '../programSample/programSample';

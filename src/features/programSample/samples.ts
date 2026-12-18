@@ -9,9 +9,9 @@ import {
     getAppDir,
     logger,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { existsSync, mkdirSync } from 'fs';
-import { copyFile, mkdir, readFile, writeFile } from 'fs/promises';
-import { join } from 'path';
+import { existsSync, mkdirSync } from 'node:fs';
+import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
 
 export interface Firmware {
     file: string;
