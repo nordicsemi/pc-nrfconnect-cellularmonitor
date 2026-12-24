@@ -5,7 +5,7 @@
  */
 
 import { type StreamPacket } from '@nordicsemi/nrfml-js';
-import EventEmitter from 'events';
+import EventEmitter from 'node:events';
 
 import type { NetworkType } from '../tracingEvents/types';
 import { type eventType } from './formats';

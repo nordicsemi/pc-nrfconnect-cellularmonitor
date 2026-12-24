@@ -5,8 +5,8 @@
  */
 
 import { getAppDataDir } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import path from 'path';
-import { pathToFileURL } from 'url';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 import type { RootState } from '../../app/appReducer';
 import { autoDetectDbRootFolder } from '../../app/store';

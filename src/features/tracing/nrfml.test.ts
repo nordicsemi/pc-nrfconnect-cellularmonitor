@@ -5,7 +5,7 @@
  */
 
 import { testUtils } from '@nordicsemiconductor/pc-nrfconnect-shared/test';
-import path from 'path';
+import path from 'node:path';
 
 import appReducer from '../../app/appReducer';
 import { getMockStore, mockedDataDir } from '../../common/testUtils';

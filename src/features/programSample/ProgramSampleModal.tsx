@@ -20,7 +20,7 @@ import {
     setWaitForDevice,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
 import { shell } from 'electron';
-import { basename, dirname } from 'path';
+import { basename, dirname } from 'node:path';
 
 import { setTerminalSerialPort } from '../terminal/serialPortSlice';
 import { autoSetUartSerialPort } from '../terminal/uartSerialPort';

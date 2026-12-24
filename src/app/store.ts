@@ -8,7 +8,7 @@ import {
     getAppFile,
     getPersistentStore,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import path from 'path';
+import path from 'node:path';
 
 import {
     ALL_TRACE_FORMATS,

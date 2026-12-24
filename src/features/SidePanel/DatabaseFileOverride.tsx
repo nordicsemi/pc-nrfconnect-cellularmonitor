@@ -15,7 +15,7 @@ import {
     telemetry,
     truncateMiddle,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { basename } from 'path';
+import { basename } from 'node:path';
 
 import { deleteDbFilePath, storeManualDbFilePath } from '../../app/store';
 import EventAction from '../../app/usageDataActions';
